@@ -4,7 +4,7 @@
 
 I build and write about difficult Adobe Experience Platform problems: identity resolution, merge policy, consent as live state, journey failure modes, custom-action contracts, and trusted measurement in Customer Journey Analytics.
 
-## Flagship project
+## Flagship projects
 
 ### [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator)
 
@@ -15,6 +15,17 @@ Interactive synthetic simulator showing how identity shift, consent revocation d
 - Customer-impact metrics and publish/hold verdict
 - Simulation / Test mode / Dry run / failure-injection evidence table
 - Unit-tested scenarios and copyable evidence report
+- [Live demo](https://prathistgowda.github.io/ajo-journey-failure-simulator/)
+
+### [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator)
+
+Interactive synthetic simulator for AEP identity breakpoints: ECID, CRM ID, email hash, phone, loyalty ID, shared devices, recycled phone numbers, namespace priority, merge-policy stale winners, consent scope, AJO duplicate qualification, frequency-cap multiplication, and CJA person inflation.
+
+- Identity-graph visualization with linked, missing, blocked, risky, and wrong edges
+- Profile fragments before → clusters after
+- Merge/split verdict, readiness score, severity findings with fixes
+- Unit-tested scenarios and copyable evidence report
+- [Live demo](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/)
 
 ## Focus areas
 
