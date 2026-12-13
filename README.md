@@ -6,7 +6,7 @@ I build and write about difficult Adobe Experience Platform problems: identity r
 
 ## Flagship project
 
-### AJO Journey Failure Simulator
+### [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator)
 
 Interactive synthetic simulator showing how identity shift, consent revocation during a wait, duplicate re-entry, stale profile data, custom-action timeout-after-accept, missing idempotency, frequency capping, endpoint saturation, ugly personalization data, and observability gaps compose into production failures.
 
