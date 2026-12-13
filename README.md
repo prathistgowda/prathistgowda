@@ -65,8 +65,8 @@ Selected earlier work for production context — not counted in the flagship sys
 
 | Project | Role | Scope | Boundary |
 |---|---|---|---|
-| [NEC Athletics CJA Reporting](https://athletics.nec.edu/) | College-side CJA contributor | Athletics-page data into CJA reports, KPIs, identity rules, and segments for college/community sports promotion | Reporting only; recreated report figures are illustrative/synthetic, not original measured data |
-| Sagility Healthcare AEP/AJO | AEP/AJO Developer | 300K+ healthcare profiles, HIPAA-aware data handling, Web SDK setup/testing/debugging, identity/consent-aware journeys | Sagility named as employer only; no client name, confidential details, or metrics beyond 300K+ |
+| [NEC Athletics CJA Reporting · Apr–Jul 2023](https://athletics.nec.edu/) | College-side CJA contributor | Athletics-page data into CJA reports, KPIs, identity rules, and segments for college/community sports promotion | Reporting only; recreated report figures are illustrative/synthetic, not original measured data |
+| Sagility Healthcare AEP/AJO · Jul 2023–May 2024 | AEP/AJO Developer | 300K+ healthcare profiles, HIPAA-aware data handling, Web SDK setup/testing/debugging, identity/consent-aware journeys | Sagility named as employer only; no client name, confidential details, or metrics beyond 300K+ |
 
 ## Hot topics I work on
 
