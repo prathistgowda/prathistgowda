@@ -59,6 +59,15 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 | [Consent Propagation & Suppression Proof Engine](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
 | [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | Expert portfolio connecting systems, architecture, hot topics, writing, certifications | Interactive project explorer, proof metrics, responsive accessible design | [Open](https://prathistgowda.github.io/) | Site tests |
 
+## Earlier Adobe work
+
+Selected earlier work for production context — not counted in the flagship systems, live demos, or 44 flagship tests above.
+
+| Project | Role | Scope | Boundary |
+|---|---|---|---|
+| [NEC Athletics CJA Reporting](https://athletics.nec.edu/) | College-side CJA contributor | Athletics-page data into CJA reports, KPIs, identity rules, and segments for college/community sports promotion | Reporting only; recreated report figures are illustrative/synthetic, not original measured data |
+| Sagility Healthcare AEP/AJO | AEP/AJO Developer | 300K+ healthcare profiles, HIPAA-aware data handling, Web SDK setup/testing/debugging, identity/consent-aware journeys | Sagility named as employer only; no client name, confidential details, or metrics beyond 300K+ |
+
 ## Hot topics I work on
 
 - **Agentic AI governance** — human approval, escalation, contestability, audit evidence for autonomous journeys
