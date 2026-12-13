@@ -1,16 +1,39 @@
-## Hi there 👋
+# Prathist Gowda Ashwath Narayana
 
-<!--
-**prathistgowda/prathistgowda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AJO/CJA/AEP Developer · Adobe Certified Expert — Adobe Journey Optimizer & Customer Journey Analytics**
 
-Here are some ideas to get you started:
+I build and write about difficult Adobe Experience Platform problems: identity resolution, merge policy, consent as live state, journey failure modes, custom-action contracts, and trusted measurement in Customer Journey Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Flagship project
+
+### AJO Journey Failure Simulator
+
+Interactive synthetic simulator showing how identity shift, consent revocation during a wait, duplicate re-entry, stale profile data, custom-action timeout-after-accept, missing idempotency, frequency capping, endpoint saturation, ugly personalization data, and observability gaps compose into production failures.
+
+- Deterministic simulation engine
+- Severity-ranked findings with fixes
+- Customer-impact metrics and publish/hold verdict
+- Simulation / Test mode / Dry run / failure-injection evidence table
+- Unit-tested scenarios and copyable evidence report
+
+## Focus areas
+
+- Adobe Journey Optimizer: event-based and audience-qualification journeys, conditions, waits, re-entrance, custom actions, Offer Decisioning, consent and suppression
+- Adobe Experience Platform: XDM schemas, identity namespaces, merge policy, streaming/batch ingestion, Real-Time CDP, destinations
+- Customer Journey Analytics: data views, journey fallout, attribution, suppression proof, reconciliation
+- Production readiness: idempotency, retries, fallback, capping/throttling, ugly-data testing, observability
+
+## Writing
+
+- [The Identity Graph — AEP/AJO/CJA](https://prathist.substack.com/)
+- [Medium](https://medium.com/@prathist)
+- [Hashnode](https://prathist.hashnode.dev/)
+- [LinkedIn](https://www.linkedin.com/in/prathist)
+
+## Certifications
+
+- Adobe Certified Expert — Adobe Journey Optimizer Developer (AD0-E606)
+- Adobe Certified Expert — Customer Journey Analytics Developer (AD0-E604)
+- Adobe Real-Time CDP Collaboration
+
+> Synthetic examples only. No client code, customer data, or confidential implementation details are published here.
