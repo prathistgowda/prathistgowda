@@ -24,17 +24,17 @@ I build inspectable systems for the hardest Adobe Experience Platform problems: 
 |---|---|
 | **Portfolio** — hot expert systems, architecture, writing, certifications | [prathistgowda.github.io](https://prathistgowda.github.io/) |
 | **Project board** — flagship status + roadmap | [AEP/AJO/CJA Flagship Portfolio](https://github.com/users/prathistgowda/projects/1) |
-| **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) |
+| **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) · [Consent](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) |
 | **Writing** — difficult AEP/AJO/CJA problems | [The Identity Graph](https://prathist.substack.com/) · [Medium](https://medium.com/@prathist) |
 
 ## Proof, not claims
 
 | Signal | Evidence |
 |---|---|
-| **3 flagship systems** | AJO failure injection · Identity graph breakpoints · XDM ingestion contracts |
-| **29 flagship tests** | AJO 6 · Identity 10 · XDM 13 |
-| **3 live demos** | Public, deterministic, dependency-free, CI-tested |
-| **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) |
+| **4 flagship systems** | AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof |
+| **44 flagship tests** | AJO 6 · Identity 10 · XDM 13 · Consent 15 |
+| **4 live demos** | Public, deterministic, dependency-free, CI-tested |
+| **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) · [Consent](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/releases/tag/v1.0.0) |
 | **Evidence-first outputs** | Severity findings, fixes, customer-impact metrics, evidence tables, copyable reports, JSON export |
 
 > Passing a canvas, payload parse, or profile lookup is not proof. Proof is identity, consent, timing, retries, volume, fallback, suppression, and measurement reconciled together.
@@ -42,9 +42,9 @@ I build inspectable systems for the hardest Adobe Experience Platform problems: 
 ## Architecture lens
 
 ```text
-XDM contract → Identity graph → AJO execution → CJA proof
-     │               │                │               │
-  attach?        who is this?      send/hold?     prove it
+XDM contract → Identity graph → Consent proof → AJO execution → CJA proof
+     │               │                │                │               │
+  attach?        who is this?      still allowed?    send/hold?     prove it
 ```
 
 A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream.
@@ -56,12 +56,13 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 | [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
 | [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
 | [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
+| [Consent Propagation & Suppression Proof Engine](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
 | [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | Expert portfolio connecting systems, architecture, hot topics, writing, certifications | Interactive project explorer, proof metrics, responsive accessible design | [Open](https://prathistgowda.github.io/) | Site tests |
 
 ## Hot topics I work on
 
 - **Agentic AI governance** — human approval, escalation, contestability, audit evidence for autonomous journeys
-- **Consent as live state** — permission changing during waits, branches, retries, and channel switches
+- **Consent as live state** — permission changing during waits, branches, retries, and channel switches; propagation latency, pre-send gates, and suppression proof
 - **Identity resolution** — graph linking vs merge policy, split profiles, wrong merges, stale winners
 - **Real-time decisioning** — Offer/journey decisions under stale profile, ugly data, and missing idempotency
 - **Production readiness** — failure injection beyond happy-path testing: volume, fallback, retries, capacity, observability
@@ -92,7 +93,6 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 ## Currently exploring
 
 - Agentic journey governance: human approval, escalation, contestability, and evidence
-- Consent propagation and suppression proof across identity fragments
 - CJA fallout reconciliation against AJO journey-step and message-feedback evidence
 - SFMC-to-AJO migration parity: audiences, journey steps, personalization, suppression/fatigue
 
