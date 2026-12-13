@@ -27,6 +27,15 @@ Interactive synthetic simulator for AEP identity breakpoints: ECID, CRM ID, emai
 - Unit-tested scenarios and copyable evidence report
 - [Live demo](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/)
 
+### [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator)
+
+Interactive synthetic validator for AEP XDM ingestion contracts: identityMap, timestamp, eventType, consent, DULE, type/enum drift, PII leakage, schema-class mismatch, duplicate `_id`, datastream mapping gaps, AJO trigger readiness, and CJA reporting readiness.
+
+- Payload editor with field-by-field findings, JSON path, expected vs actual, and fixes
+- Contract score, PASS/WARN/FAIL verdict, normalized payload suggestion
+- Unit-tested presets and copyable evidence report
+- [Live demo](https://prathistgowda.github.io/xdm-ingestion-contract-validator/)
+
 ## Focus areas
 
 - Adobe Journey Optimizer: event-based and audience-qualification journeys, conditions, waits, re-entrance, custom actions, Offer Decisioning, consent and suppression
