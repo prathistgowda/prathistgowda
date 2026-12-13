@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://prathistgowda.github.io/assets/prathist-speaking.jpg" alt="Prathist Gowda Ashwath Narayana speaking with a microphone" width="220">
+</p>
+
 # Prathist Gowda Ashwath Narayana
 
 ### AJO / CJA / AEP Developer · Adobe Certified Expert — AJO & CJA
@@ -7,11 +11,21 @@
 I build inspectable systems for the hardest Adobe Experience Platform problems: identity that splits or wrong-merges, consent that changes mid-journey, XDM contracts that parse but don’t attach, custom actions that timeout after accept, and measurement that must prove suppression — not assume it.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-prathistgowda.github.io-0ea5e9?style=flat-square)](https://prathistgowda.github.io/)
+[![Project Board](https://img.shields.io/badge/Project%20Board-AEP%2FAJO%2FCJA%20Flagships-a78bfa?style=flat-square&logo=github)](https://github.com/users/prathistgowda/projects/1)
 [![GitHub](https://img.shields.io/badge/GitHub-prathistgowda-111827?style=flat-square&logo=github)](https://github.com/prathistgowda)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-prathist-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/prathist)
 [![Substack](https://img.shields.io/badge/Substack-The%20Identity%20Graph-ff6719?style=flat-square&logo=substack&logoColor=white)](https://prathist.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-%40prathist-111827?style=flat-square&logo=medium)](https://medium.com/@prathist)
 [![Hashnode](https://img.shields.io/badge/Hashnode-prathist-2962ff?style=flat-square&logo=hashnode&logoColor=white)](https://prathist.hashnode.dev/)
+
+## Start here
+
+| Inspect | Link |
+|---|---|
+| **Portfolio** — hot expert systems, architecture, writing, certifications | [prathistgowda.github.io](https://prathistgowda.github.io/) |
+| **Project board** — flagship status + roadmap | [AEP/AJO/CJA Flagship Portfolio](https://github.com/users/prathistgowda/projects/1) |
+| **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) |
+| **Writing** — difficult AEP/AJO/CJA problems | [The Identity Graph](https://prathist.substack.com/) · [Medium](https://medium.com/@prathist) |
 
 ## Proof, not claims
 
@@ -20,6 +34,7 @@ I build inspectable systems for the hardest Adobe Experience Platform problems: 
 | **3 flagship systems** | AJO failure injection · Identity graph breakpoints · XDM ingestion contracts |
 | **29 flagship tests** | AJO 6 · Identity 10 · XDM 13 |
 | **3 live demos** | Public, deterministic, dependency-free, CI-tested |
+| **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) |
 | **Evidence-first outputs** | Severity findings, fixes, customer-impact metrics, evidence tables, copyable reports, JSON export |
 
 > Passing a canvas, payload parse, or profile lookup is not proof. Proof is identity, consent, timing, retries, volume, fallback, suppression, and measurement reconciled together.
