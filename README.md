@@ -1,37 +1,65 @@
 # Prathist Gowda Ashwath Narayana
 
-**AJO/CJA/AEP Developer · Adobe Certified Expert — Adobe Journey Optimizer & Customer Journey Analytics**
+### AJO / CJA / AEP Developer · Adobe Certified Expert — AJO & CJA
 
+**Journeys don’t fail at one node. They fail in composition.**
+
+I build inspectable systems for the hardest Adobe Experience Platform problems: identity that splits or wrong-merges, consent that changes mid-journey, XDM contracts that parse but don’t attach, custom actions that timeout after accept, and measurement that must prove suppression — not assume it.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-prathistgowda.github.io-0ea5e9?style=flat-square)](https://prathistgowda.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-prathistgowda-111827?style=flat-square&logo=github)](https://github.com/prathistgowda)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-prathist-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/prathist)
-[![Medium](https://img.shields.io/badge/Medium-%40prathist-111827?style=flat-square&logo=medium)](https://medium.com/@prathist)
 [![Substack](https://img.shields.io/badge/Substack-The%20Identity%20Graph-ff6719?style=flat-square&logo=substack&logoColor=white)](https://prathist.substack.com/)
+[![Medium](https://img.shields.io/badge/Medium-%40prathist-111827?style=flat-square&logo=medium)](https://medium.com/@prathist)
 [![Hashnode](https://img.shields.io/badge/Hashnode-prathist-2962ff?style=flat-square&logo=hashnode&logoColor=white)](https://prathist.hashnode.dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0ea5e9?style=flat-square)](https://prathistgowda.github.io/)
 
-I build and write about difficult Adobe Experience Platform problems: identity resolution, merge policy, consent as live state, XDM ingestion contracts, journey failure modes, custom-action contracts, and trusted measurement in Customer Journey Analytics.
+## Proof, not claims
 
-> **Portfolio principle:** passing a canvas, payload parse, or profile lookup is not proof. Proof is composition — identity, consent, timing, retries, volume, fallback, suppression, and measurement reconciled together.
+| Signal | Evidence |
+|---|---|
+| **3 flagship systems** | AJO failure injection · Identity graph breakpoints · XDM ingestion contracts |
+| **29 flagship tests** | AJO 6 · Identity 10 · XDM 13 |
+| **3 live demos** | Public, deterministic, dependency-free, CI-tested |
+| **Evidence-first outputs** | Severity findings, fixes, customer-impact metrics, evidence tables, copyable reports, JSON export |
 
-## Flagship projects
+> Passing a canvas, payload parse, or profile lookup is not proof. Proof is identity, consent, timing, retries, volume, fallback, suppression, and measurement reconciled together.
 
-| Project | Live demo | Focus | Tests |
-|---|---|---|---|
-| [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | Identity shift, consent revocation, re-entrance, timeout duplicates, capping, volume, fallback, observability | 6 |
-| [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | ECID/CRM/email/phone/loyalty, split profiles, wrong merges, merge policy, consent scope, CJA inflation | 10 |
-| [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, PII leakage, AJO/CJA readiness | 13 |
-| [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | [Open](https://prathistgowda.github.io/) | Expert portfolio landing page connecting projects, writing, and certifications | Site tests |
+## Architecture lens
 
-All projects are deterministic, dependency-free JavaScript with severity-ranked findings, fixes, evidence tables, copyable reports, and JSON export where applicable.
+```text
+XDM contract → Identity graph → AJO execution → CJA proof
+     │               │                │               │
+  attach?        who is this?      send/hold?     prove it
+```
+
+A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream.
+
+## Flagship systems
+
+| System | Problem it exposes | Evidence | Live demo | Tests |
+|---|---|---|---|---:|
+| [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
+| [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
+| [XDM Ingestion Contract Validator](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
+| [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | Expert portfolio connecting systems, architecture, hot topics, writing, certifications | Interactive project explorer, proof metrics, responsive accessible design | [Open](https://prathistgowda.github.io/) | Site tests |
+
+## Hot topics I work on
+
+- **Agentic AI governance** — human approval, escalation, contestability, audit evidence for autonomous journeys
+- **Consent as live state** — permission changing during waits, branches, retries, and channel switches
+- **Identity resolution** — graph linking vs merge policy, split profiles, wrong merges, stale winners
+- **Real-time decisioning** — Offer/journey decisions under stale profile, ugly data, and missing idempotency
+- **Production readiness** — failure injection beyond happy-path testing: volume, fallback, retries, capacity, observability
+- **Trusted measurement** — CJA fallout reconciled to journey-step, message-feedback, suppression, and person-count evidence
 
 ## Expertise matrix
 
 | Area | Depth |
 |---|---|
-| **Adobe Journey Optimizer** | Event-based and audience-qualification journeys, waits/branches, re-entrance, conditions, custom actions, Offer Decisioning, content fragments/Handlebars, consent/suppression, fatigue/capping, Test mode/Dry run evidence |
-| **Adobe Experience Platform / Real-Time CDP** | XDM schemas and field groups, identity namespaces/graph, merge policy, Real-Time Customer Profile, streaming/batch ingestion, Web SDK/datastreams, audiences, destinations, Query Service, DULE/consent governance |
+| **Adobe Journey Optimizer** | Event/audience journeys, waits/branches, re-entrance, conditions, custom actions, Offer Decisioning, fragments/Handlebars, consent/suppression, fatigue/capping, publish evidence |
+| **Adobe Experience Platform / Real-Time CDP** | XDM schemas, identity namespaces/graph, merge policy, Real-Time Customer Profile, streaming/batch ingestion, Web SDK/datastreams, audiences, destinations, DULE/consent governance |
 | **Customer Journey Analytics** | Connections, data views, segments, calculated metrics, derived fields, fallout/waterfall, attribution, suppression proof, journey reconciliation |
-| **Production readiness** | Idempotency, timeout-after-accept, retry classification, fallback, endpoint capacity, ugly-data testing, observability identifiers, publish/hold evidence |
+| **Production readiness** | Idempotency, timeout-after-accept, retry classification, fallback, endpoint capacity, ugly-data testing, observability identifiers, publish/hold decisions |
 
 ## Writing
 
@@ -48,9 +76,9 @@ All projects are deterministic, dependency-free JavaScript with severity-ranked 
 
 ## Currently exploring
 
+- Agentic journey governance: human approval, escalation, contestability, and evidence
 - Consent propagation and suppression proof across identity fragments
 - CJA fallout reconciliation against AJO journey-step and message-feedback evidence
-- SFMC-to-AJO migration analysis: audiences, journey steps, personalization, suppression/fatigue parity
-- Agentic journey governance: human approval, escalation, and contestability
+- SFMC-to-AJO migration parity: audiences, journey steps, personalization, suppression/fatigue
 
 > Synthetic examples only. No client code, customer data, confidential implementation details, fake metrics, or claimed Adobe-internal execution are published here. Verify product behavior against current Adobe Experience League documentation and sandbox evidence.
