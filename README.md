@@ -30,7 +30,7 @@ I build inspectable systems for difficult Adobe Experience Platform problems: id
 
 | Signal | Evidence |
 |---|---|
-| **11 flagship systems** | **Credit One Bank (Aug 2024–Nov 2026), 6:** AJO campaigns/journeys/custom actions/waterfall · SFMC sendoff migration · AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · Sagility healthcare (Jul 2023–May 2024) · NEC CJA (Apr–Jul 2023) · Rippling ACC→AJO/AEP migration + initial AJO/CJA/AEP issues (Jan 2021–Jul 2022) · Altumind Launch/Analytics consent proof (Jan 2020–Jan 2021) |
+| **11 flagship systems** | **Credit One Bank (Aug 2024–Present):** AJO campaigns/journeys/custom actions/waterfall · SFMC sendoff migration · AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · Sagility healthcare (Jul 2023–May 2024) · NEC CJA (Apr–Jul 2023) · Rippling ACC→AJO/AEP migration + initial AJO/CJA/AEP issues (Jan 2021–Jul 2022) · Altumind Launch/Analytics consent proof (Jan 2020–Jan 2021) |
 | **127 flagship tests** | Credit One Bank AJO waterfall 14 · SFMC proof 6 · AJO 6 · Identity 10 · XDM 13 · Consent 15 · NEC 15 · Sagility 14 · Rippling migration 12 · Rippling issues 12 · Altumind 10 |
 | **10 live demos** | Public, deterministic, dependency-free, CI-tested |
 | **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) · [Consent](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/releases/tag/v1.0.0) · [NEC](https://github.com/prathistgowda/nec-athletics-cja-journey-analytics/releases/tag/v1.0.0) · [Sagility](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness/releases/tag/v1.0.0) |
@@ -46,43 +46,43 @@ XDM contract → Identity graph → Consent proof → AJO execution → CJA proo
   attach?        who is this?      still allowed?    send/hold?     prove it
 ```
 
-A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Six flagships are grouped inside **Credit One Bank** (Aug 2024–Nov 2026), including AJO campaigns/journeys/custom actions with CJA waterfall proof; five dated, year-appropriate case-study flagships — Sagility, NEC, two from Rippling, and Altumind — ground the same chain in dated context, with no later-era features attributed to earlier roles. Synthetic systems rebuilt from project patterns — the simulators themselves were not used in those projects; no client data/official endorsement.
+A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Flagships are grouped inside **Credit One Bank** (Aug 2024–Present), including AJO campaigns/journeys/custom actions with CJA waterfall proof; dated, year-appropriate case-study flagships — Sagility, NEC, Rippling, and Altumind — ground the same chain in dated context, with no later-era features attributed to earlier roles. Synthetic systems rebuilt from project patterns — the simulators themselves were not used in those projects; no client data/official endorsement.
 
 ## Flagship systems — grouped inside each company
 
 Projects stay inside the company where the work happened, newest first. Companies are named as project context only; every system is a synthetic rebuild with no client data, code, confidential details or official endorsement.
 
-### Credit One Bank · Aug 2024–Nov 2026 · 6 projects
+### Credit One Bank · Aug 2024–Present
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
-| [Credit One Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Nov 2026](https://github.com/prathistgowda/bank-ajo-campaign-journey-waterfall-proof) | Initial-days Credit One Bank pattern: campaigns/journeys send, custom actions hand off, waterfall must prove entry→conversion; entry-time consent, unsafe retries, unreconciled stages | READY/CONDITIONAL/HOLD verdict, send-time consent + idempotency + person-based waterfall reconciliation; company named as project context only; synthetic, no bank data/official endorsement | [Open](https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/) | 14 |
-| [The Sendoff Was Still in SFMC — SFMC custom-action sendoff to native AJO · Credit One Bank · Aug 2024–Nov 2026](https://github.com/prathistgowda/sfmc-to-ajo-migration-proof) | Journeys in AJO, email still leaving via custom action into SFMC: rendering, suppression, bounce feedback, measurement in old platform | Payload-contract inventory, rule extraction, consent-first reconciliation engine, parallel-run cutover; synthetic labelled | [Article](https://medium.com/@prathist/your-ajo-journey-sends-through-sfmc-moving-the-sendoff-native-is-the-real-migration-51d018bd5c8e) | 6 |
-| [AJO Journey Failure Simulator · Credit One Bank · Aug 2024–Nov 2026](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, modelled customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
-| [Identity Graph Breakpoint Simulator · Credit One Bank · Aug 2024–Nov 2026](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
-| [XDM Ingestion Contract Validator · Credit One Bank · Aug 2024–Nov 2026](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
-| [Consent Propagation & Suppression Proof Engine · Credit One Bank · Aug 2024–Nov 2026](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
+| [Credit One Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Aug 2024–Present](https://github.com/prathistgowda/bank-ajo-campaign-journey-waterfall-proof) | Initial-days Credit One Bank pattern: campaigns/journeys send, custom actions hand off, waterfall must prove entry→conversion; entry-time consent, unsafe retries, unreconciled stages | READY/CONDITIONAL/HOLD verdict, send-time consent + idempotency + person-based waterfall reconciliation; company named as project context only; synthetic, no bank data/official endorsement | [Open](https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/) | 14 |
+| [The Sendoff Was Still in SFMC — SFMC custom-action sendoff to native AJO · Credit One Bank · Aug 2024–Present](https://github.com/prathistgowda/sfmc-to-ajo-migration-proof) | Journeys in AJO, email still leaving via custom action into SFMC: rendering, suppression, bounce feedback, measurement in old platform | Payload-contract inventory, rule extraction, consent-first reconciliation engine, parallel-run cutover; synthetic labelled | [Article](https://medium.com/@prathist/your-ajo-journey-sends-through-sfmc-moving-the-sendoff-native-is-the-real-migration-51d018bd5c8e) | 6 |
+| [AJO Journey Failure Simulator · Credit One Bank · Aug 2024–Present](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, modelled customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
+| [Identity Graph Breakpoint Simulator · Credit One Bank · Aug 2024–Present](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
+| [XDM Ingestion Contract Validator · Credit One Bank · Aug 2024–Present](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
+| [Consent Propagation & Suppression Proof Engine · Credit One Bank · Aug 2024–Present](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
 
-### Sagility · Jul 2023–May 2024 · 1 project
+### Sagility · Jul 2023–May 2024
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
 | [Sagility Healthcare AEP/AJO Readiness · Jul 2023–May 2024](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness) | Illustrative 300K+ healthcare-profile scale: ECID-only identity, consent not captured, PII leakage, missing DULE, stale merge winner, entry-only suppression, CJA proof gap | READY/CONDITIONAL/NOT READY verdict, synthetic impact, HIPAA-aware guardrails; employer named only, no client/PHI/confidential details | [Open](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) | 14 |
 
-### New England College · Apr–Jul 2023 · 1 project
+### New England College · Apr–Jul 2023
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
 | [NEC Athletics CJA Journey Analytics · Apr–Jul 2023](https://github.com/prathistgowda/nec-athletics-cja-journey-analytics) | Athletics entry pages vs recruiting journey: cross-domain identity break, ECID-only person inflation, blended game-day spike, missing segment/attribution, consent over-collection | Readiness verdict, funnel/fallout, waterfall, cohort, attribution, AJO follow-up gate; reporting only, figures illustrative/synthetic | [Open](https://prathistgowda.github.io/nec-athletics-cja-journey-analytics/) | 15 |
 
-### Rippling · Jan 2021–Jul 2022 · 2 projects
+### Rippling · Jan 2021–Jul 2022
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
 | [Rippling ACC → AJO/AEP Migration · Jan 2021–Jul 2022](https://github.com/prathistgowda/rippling-acc-to-ajo-aep-migration) | ACC v7 batch/typology/templates meet brand-new AJO/AEP/CJA: timing, consent-home, identity, opt-out and feedback seams | MIGRATE/CONDITIONAL/HOLD verdict, severity findings, opt-out reconciliation; year-appropriate, employer named only, synthetic | [Open](https://prathistgowda.github.io/rippling-acc-to-ajo-aep-migration/) | 12 |
 | [Rippling Initial AJO / CJA / AEP Issues Proof · Jan 2021–Jul 2022](https://github.com/prathistgowda/rippling-initial-ajo-cja-aep-issues-proof) | Initial-days operational issues: duplicate entry, batch qualification expected as streaming, consent revoked during wait, stale-profile branching, identity/schema drift, replay inflation | READY/CONDITIONAL/HOLD verdict, severity findings, person-based CJA waterfall reconciliation; year-appropriate, employer named only, synthetic | [Open](https://prathistgowda.github.io/rippling-initial-ajo-cja-aep-issues-proof/) | 12 |
 
-### Altumind · Jan 2020–Jan 2021 · 1 project
+### Altumind · Jan 2020–Jan 2021
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
@@ -116,7 +116,7 @@ Projects stay inside the company where the work happened, newest first. Companie
 
 | Role | Context | What it proves here |
 |---|---|---|
-| AJO/CJA Developer · Aug 2024–Nov 2026 | Credit One Bank | Event/audience-qualification journeys at 50K–1M+ scale, overlapping-entry deduplication, fatigue/suppression, ECID/EID stitching, SFMC-to-AJO/AEP migration support, migration + email-validation tooling, AJO Test Mode/Dry Run and Query Service SQL validation, CJA waterfall reconciliation — proof: [Credit One Bank AJO Waterfall](https://github.com/prathistgowda/bank-ajo-campaign-journey-waterfall-proof) (14 tests) |
+| AJO/CJA Developer · Aug 2024–Present | Credit One Bank | Event/audience-qualification journeys at 50K–1M+ scale, overlapping-entry deduplication, fatigue/suppression, ECID/EID stitching, SFMC-to-AJO/AEP migration support, migration + email-validation tooling, AJO Test Mode/Dry Run and Query Service SQL validation, CJA waterfall reconciliation — proof: [Credit One Bank AJO Waterfall](https://github.com/prathistgowda/bank-ajo-campaign-journey-waterfall-proof) (14 tests) |
 | AEP/AJO Developer · Jul 2023–May 2024 | Sagility, healthcare | 300K+ patient profiles unified, Web SDK/datastream streaming, Azure Blob AEP-to-SFMC export, Customer AI + Offer Decisioning, DULE/consent/HIPAA controls, CJA funnel diagnosis |
 | CJA Intern · Apr–Jul 2023 | New England College | Athletics CJA reporting, KPIs, identity rules, segments, qualified/inclusion/exclusion waterfall and fallout, A/B and multivariate measurement |
 | Adobe Campaign Developer · Jan 2021–Jul 2022 | Rippling | Campaign Classic v7 banking/finance workflows, typology rules, ACC-to-AJO/AEP/CJA migration patterns, Web SDK audiences, CJA journey measurement — proof: [Rippling ACC → AJO/AEP Migration](https://github.com/prathistgowda/rippling-acc-to-ajo-aep-migration) + [Initial Issues](https://github.com/prathistgowda/rippling-initial-ajo-cja-aep-issues-proof) (12 + 12 tests) |
