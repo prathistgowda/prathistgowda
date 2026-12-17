@@ -8,7 +8,7 @@
 
 **Journeys don’t fail at one node. They fail in composition.**
 
-I build inspectable systems for the hardest Adobe Experience Platform problems: identity that splits or wrong-merges, consent that changes mid-journey, XDM contracts that parse but don’t attach, custom actions that timeout after accept, and measurement that must prove suppression — not assume it.
+I build inspectable systems for difficult Adobe Experience Platform problems: identity that splits or wrong-merges, consent that changes mid-journey, XDM contracts that parse but don’t attach, custom actions that timeout after accept, and measurement that must prove suppression — not assume it.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-prathistgowda.github.io-0ea5e9?style=flat-square)](https://prathistgowda.github.io/)
 [![Project Board](https://img.shields.io/badge/Project%20Board-AEP%2FAJO%2FCJA%20Flagships-a78bfa?style=flat-square&logo=github)](https://github.com/users/prathistgowda/projects/1)
@@ -21,20 +21,20 @@ I build inspectable systems for the hardest Adobe Experience Platform problems: 
 
 | Inspect | Link |
 |---|---|
-| **Portfolio** — hot expert systems, architecture, writing, certifications | [prathistgowda.github.io](https://prathistgowda.github.io/) |
+| **Portfolio** — flagship systems, architecture, writing, certifications | [prathistgowda.github.io](https://prathistgowda.github.io/) |
 | **Project board** — flagship status + roadmap | [AEP/AJO/CJA Flagship Portfolio](https://github.com/users/prathistgowda/projects/1) |
 | **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) · [Consent](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) · [NEC CJA](https://prathistgowda.github.io/nec-athletics-cja-journey-analytics/) · [Sagility Healthcare](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) |
 | **Writing** — difficult AEP/AJO/CJA problems | [The Identity Graph](https://prathist.substack.com/) · [Medium](https://medium.com/@prathist) |
 
-## Proof, not claims
+## Inspectable evidence
 
 | Signal | Evidence |
 |---|---|
-| **6 flagship systems** | AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · NEC CJA case study (Apr–Jul 2023) · Sagility healthcare case study (Jul 2023–May 2024) |
-| **73 flagship tests** | AJO 6 · Identity 10 · XDM 13 · Consent 15 · NEC 15 · Sagility 14 |
+| **7 flagship systems** | SFMC sendoff migration · AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · NEC CJA case study (Apr–Jul 2023) · Sagility healthcare case study (Jul 2023–May 2024) |
+| **79 flagship tests** | SFMC proof 6 · AJO 6 · Identity 10 · XDM 13 · Consent 15 · NEC 15 · Sagility 14 |
 | **6 live demos** | Public, deterministic, dependency-free, CI-tested |
 | **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) · [Consent](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/releases/tag/v1.0.0) · [NEC](https://github.com/prathistgowda/nec-athletics-cja-journey-analytics/releases/tag/v1.0.0) · [Sagility](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness/releases/tag/v1.0.0) |
-| **Evidence-first outputs** | Severity findings, fixes, customer-impact metrics, evidence tables, copyable reports, JSON export |
+| **Evidence-first outputs** | Severity findings, fixes, modelled customer impact, evidence tables, copyable reports, JSON export |
 
 > Passing a canvas, payload parse, or profile lookup is not proof. Proof is identity, consent, timing, retries, volume, fallback, suppression, and measurement reconciled together.
 
@@ -46,21 +46,22 @@ XDM contract → Identity graph → Consent proof → AJO execution → CJA proo
   attach?        who is this?      still allowed?    send/hold?     prove it
 ```
 
-A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Four flagships carry Bank project · Started Aug 2024 context; the NEC (Apr–Jul 2023) and Sagility (Jul 2023–May 2024) case-study flagships ground the same chain in dated production context. Expert patterns from project work that helped the organization; synthetic system, no client data/official endorsement.
+A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Four flagships are grounded in financial-services journey work (Aug 2024–Nov 2026); the NEC (Apr–Jul 2023) and Sagility (Jul 2023–May 2024) case-study flagships ground the same chain in dated case-study context. Synthetic systems rebuilt from project patterns — the simulators themselves were not used in those projects; no client data/official endorsement.
 
 ## Flagship systems
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
-| [AJO Journey Failure Simulator · Bank project · Started Aug 2024](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
-| [Identity Graph Breakpoint Simulator · Bank project · Started Aug 2024](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
-| [XDM Ingestion Contract Validator · Bank project · Started Aug 2024](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
-| [Consent Propagation & Suppression Proof Engine · Bank project · Started Aug 2024](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
+| [The Sendoff Was Still in SFMC — SFMC custom-action sendoff to native AJO](https://github.com/prathistgowda/sfmc-to-ajo-migration-proof) | Journeys in AJO, email still leaving via custom action into SFMC: rendering, suppression, bounce feedback, measurement in old platform | Payload-contract inventory, rule extraction, consent-first reconciliation engine, parallel-run cutover; synthetic labelled | [Article](https://medium.com/@prathist/your-ajo-journey-sends-through-sfmc-moving-the-sendoff-native-is-the-real-migration-51d018bd5c8e) | 6 |
+| [AJO Journey Failure Simulator · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, modelled customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
+| [Identity Graph Breakpoint Simulator · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
+| [XDM Ingestion Contract Validator · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | identityMap, timestamp, eventType, consent, DULE, type/enum drift, tenant-field typos, duplicate `_id`, PII leakage | Contract score, JSON-path findings, expected vs actual, fixes, normalized payload, AJO/CJA readiness | [Open](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | 13 |
+| [Consent Propagation & Suppression Proof Engine · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) | Opt-out during AJO waits, profile vs `idSpecific` scope, wrong-fragment consent, merge stale winner, propagation delay, retry/channel-switch bypass | Send/suppress/hold verdict, suppression-identity reconciliation, CJA proof gaps | [Open](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) | 15 |
 | [NEC Athletics CJA Journey Analytics · Apr–Jul 2023](https://github.com/prathistgowda/nec-athletics-cja-journey-analytics) | Athletics entry pages vs recruiting journey: cross-domain identity break, ECID-only person inflation, blended game-day spike, missing segment/attribution, consent over-collection | Readiness verdict, funnel/fallout, waterfall, cohort, attribution, AJO follow-up gate; reporting only, figures illustrative/synthetic | [Open](https://prathistgowda.github.io/nec-athletics-cja-journey-analytics/) | 15 |
-| [Sagility Healthcare AEP/AJO Readiness · Jul 2023–May 2024](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness) | 300K+ healthcare profiles: ECID-only identity, consent not captured, PII leakage, missing DULE, stale merge winner, entry-only suppression, CJA proof gap | READY/CONDITIONAL/NOT READY verdict, synthetic impact, HIPAA-aware guardrails; employer named only, no client/PHI/confidential details | [Open](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) | 14 |
-| [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | Expert portfolio connecting systems, architecture, hot topics, writing, certifications | Interactive project explorer, proof metrics, responsive accessible design | [Open](https://prathistgowda.github.io/) | Site tests |
+| [Sagility Healthcare AEP/AJO Readiness · Jul 2023–May 2024](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness) | Illustrative 300K+ healthcare-profile scale: ECID-only identity, consent not captured, PII leakage, missing DULE, stale merge winner, entry-only suppression, CJA proof gap | READY/CONDITIONAL/NOT READY verdict, synthetic impact, HIPAA-aware guardrails; employer named only, no client/PHI/confidential details | [Open](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) | 14 |
+| [Portfolio site](https://github.com/prathistgowda/prathistgowda.github.io) | Portfolio connecting systems, architecture, current-focus topics, writing, certifications | Interactive project explorer, evidence summaries, responsive accessible design | [Open](https://prathistgowda.github.io/) | Site tests |
 
-## Hot topics I work on
+## Current focus areas
 
 - **Agentic AI governance** — human approval, escalation, contestability, audit evidence for autonomous journeys
 - **Consent as live state** — permission changing during waits, branches, retries, and channel switches; propagation latency, pre-send gates, and suppression proof
@@ -94,6 +95,6 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 
 - Agentic journey governance: human approval, escalation, contestability, and evidence
 - CJA fallout reconciliation against AJO journey-step and message-feedback evidence
-- SFMC-to-AJO migration parity: audiences, journey steps, personalization, suppression/fatigue
+- SFMC-to-AJO sendoff migration: native channel readiness, suppression/fatigue, feedback and CJA proof parity
 
 > Synthetic examples only. No client code, customer data, confidential implementation details, fake metrics, or claimed Adobe-internal execution are published here. Verify product behavior against current Adobe Experience League documentation and sandbox evidence.
