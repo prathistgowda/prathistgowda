@@ -16,7 +16,6 @@ I build inspectable systems for the hardest Adobe Experience Platform problems: 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-prathist-0a66c2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/prathist)
 [![Substack](https://img.shields.io/badge/Substack-The%20Identity%20Graph-ff6719?style=flat-square&logo=substack&logoColor=white)](https://prathist.substack.com/)
 [![Medium](https://img.shields.io/badge/Medium-%40prathist-111827?style=flat-square&logo=medium)](https://medium.com/@prathist)
-[![Hashnode](https://img.shields.io/badge/Hashnode-prathist-2962ff?style=flat-square&logo=hashnode&logoColor=white)](https://prathist.hashnode.dev/)
 
 ## Start here
 
@@ -83,7 +82,6 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 
 - [The Identity Graph — AEP/AJO/CJA newsletter](https://prathist.substack.com/)
 - [Medium](https://medium.com/@prathist) — AJO production failure modes, identity, consent, decisioning
-- [Hashnode](https://prathist.hashnode.dev/)
 - [LinkedIn](https://www.linkedin.com/in/prathist)
 
 ## Certifications
