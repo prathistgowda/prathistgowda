@@ -23,16 +23,16 @@ I build inspectable systems for difficult Adobe Experience Platform problems: id
 |---|---|
 | **Portfolio** — flagship systems, architecture, writing, certifications | [prathistgowda.github.io](https://prathistgowda.github.io/) |
 | **Project board** — flagship status + roadmap | [AEP/AJO/CJA Flagship Portfolio](https://github.com/users/prathistgowda/projects/1) |
-| **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) · [Consent](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) · [NEC CJA](https://prathistgowda.github.io/nec-athletics-cja-journey-analytics/) · [Sagility Healthcare](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) · [Rippling ACC→AJO/AEP](https://prathistgowda.github.io/rippling-acc-to-ajo-aep-migration/) · [Altumind Launch/Analytics](https://prathistgowda.github.io/altumind-launch-analytics-consent-proof/) |
+| **Live systems** — break them on purpose | [AJO](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) · [XDM](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) · [Consent](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/) · [NEC CJA](https://prathistgowda.github.io/nec-athletics-cja-journey-analytics/) · [Sagility Healthcare](https://prathistgowda.github.io/sagility-healthcare-aep-ajo-readiness/) · [Rippling ACC→AJO/AEP](https://prathistgowda.github.io/rippling-acc-to-ajo-aep-migration/) · [Altumind Launch/Analytics](https://prathistgowda.github.io/altumind-launch-analytics-consent-proof/) · [Bank AJO Waterfall](https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/) |
 | **Writing** — difficult AEP/AJO/CJA problems | [The Identity Graph](https://prathist.substack.com/) · [Medium](https://medium.com/@prathist) |
 
 ## Inspectable evidence
 
 | Signal | Evidence |
 |---|---|
-| **9 flagship systems** | SFMC sendoff migration · AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · Sagility healthcare (Jul 2023–May 2024) · NEC CJA (Apr–Jul 2023) · Rippling ACC→AJO/AEP migration (Jan 2021–Jul 2022) · Altumind Launch/Analytics consent proof (Jan 2020–Jan 2021) |
-| **101 flagship tests** | SFMC proof 6 · AJO 6 · Identity 10 · XDM 13 · Consent 15 · NEC 15 · Sagility 14 · Rippling 12 · Altumind 10 |
-| **8 live demos** | Public, deterministic, dependency-free, CI-tested |
+| **10 flagship systems** | Bank AJO campaigns/journeys/custom actions/waterfall (Aug 2024–Nov 2026) · SFMC sendoff migration · AJO failure injection · Identity graph breakpoints · XDM ingestion contracts · Consent propagation/suppression proof · Sagility healthcare (Jul 2023–May 2024) · NEC CJA (Apr–Jul 2023) · Rippling ACC→AJO/AEP migration (Jan 2021–Jul 2022) · Altumind Launch/Analytics consent proof (Jan 2020–Jan 2021) |
+| **115 flagship tests** | Bank AJO waterfall 14 · SFMC proof 6 · AJO 6 · Identity 10 · XDM 13 · Consent 15 · NEC 15 · Sagility 14 · Rippling 12 · Altumind 10 |
+| **9 live demos** | Public, deterministic, dependency-free, CI-tested |
 | **v1.0.0 releases** | [AJO](https://github.com/prathistgowda/ajo-journey-failure-simulator/releases/tag/v1.0.0) · [Identity](https://github.com/prathistgowda/identity-graph-breakpoint-simulator/releases/tag/v1.0.0) · [XDM](https://github.com/prathistgowda/xdm-ingestion-contract-validator/releases/tag/v1.0.0) · [Consent](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine/releases/tag/v1.0.0) · [NEC](https://github.com/prathistgowda/nec-athletics-cja-journey-analytics/releases/tag/v1.0.0) · [Sagility](https://github.com/prathistgowda/sagility-healthcare-aep-ajo-readiness/releases/tag/v1.0.0) |
 | **Evidence-first outputs** | Severity findings, fixes, modelled customer impact, evidence tables, copyable reports, JSON export |
 
@@ -46,12 +46,13 @@ XDM contract → Identity graph → Consent proof → AJO execution → CJA proo
   attach?        who is this?      still allowed?    send/hold?     prove it
 ```
 
-A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Five flagships are grounded in financial-services journey work (Aug 2024–Nov 2026); four dated, year-appropriate case-study flagships — one per earlier role (Sagility 2023–2024, NEC 2023, Rippling 2021–2022, Altumind 2020–2021) — ground the same chain in dated context, with no later-era features attributed to earlier roles. Synthetic systems rebuilt from project patterns — the simulators themselves were not used in those projects; no client data/official endorsement.
+A break upstream becomes a wrong send, multiplied frequency cap, suppression miss, or inflated person count downstream. Six flagships are grounded in financial-services journey work (Aug 2024–Nov 2026), including bank AJO campaigns/journeys/custom actions with CJA waterfall proof; four dated, year-appropriate case-study flagships — one per earlier role (Sagility 2023–2024, NEC 2023, Rippling 2021–2022, Altumind 2020–2021) — ground the same chain in dated context, with no later-era features attributed to earlier roles. Synthetic systems rebuilt from project patterns — the simulators themselves were not used in those projects; no client data/official endorsement.
 
 ## Flagship systems
 
 | System | Problem it exposes | Evidence | Live demo | Tests |
 |---|---|---|---|---:|
+| [Bank AJO Campaigns, Journeys, Custom Actions & Waterfall Proof · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/bank-ajo-campaign-journey-waterfall-proof) | Initial-days bank pattern: campaigns/journeys send, custom actions hand off, waterfall must prove entry→conversion; entry-time consent, unsafe retries, unreconciled stages | READY/CONDITIONAL/HOLD verdict, send-time consent + idempotency + person-based waterfall reconciliation; generic context, no bank/client name, synthetic | [Open](https://prathistgowda.github.io/bank-ajo-campaign-journey-waterfall-proof/) | 14 |
 | [The Sendoff Was Still in SFMC — SFMC custom-action sendoff to native AJO](https://github.com/prathistgowda/sfmc-to-ajo-migration-proof) | Journeys in AJO, email still leaving via custom action into SFMC: rendering, suppression, bounce feedback, measurement in old platform | Payload-contract inventory, rule extraction, consent-first reconciliation engine, parallel-run cutover; synthetic labelled | [Article](https://medium.com/@prathist/your-ajo-journey-sends-through-sfmc-moving-the-sendoff-native-is-the-real-migration-51d018bd5c8e) | 6 |
 | [AJO Journey Failure Simulator · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/ajo-journey-failure-simulator) | Identity shift, consent revocation during waits, duplicate re-entry, timeout-after-accept, capping, saturation, ugly data | Publish/hold verdict, modelled customer impact, Simulation / Test mode / Dry run evidence | [Open](https://prathistgowda.github.io/ajo-journey-failure-simulator/) | 6 |
 | [Identity Graph Breakpoint Simulator · Financial-services journey work · Aug 2024–Nov 2026](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) | One customer / three profiles, shared-device wrong merge, recycled phone, stale merge winner, consent on wrong fragment | Graph visualization, fragments → clusters, duplicate sends, cap multiplier, CJA inflation | [Open](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/) | 10 |
@@ -108,8 +109,8 @@ Client/employer detail beyond this table stays on the resume/portfolio; the syst
 
 ## Certifications
 
-- Adobe Certified Expert — Adobe Journey Optimizer Developer Expert (AD0-E606)
-- Adobe Certified Expert — Adobe Customer Journey Analytics Developer Expert (AD0-E604)
+- Adobe Certified Expert — Adobe Journey Optimizer Developer (AD0-E606)
+- Adobe Certified Expert — Customer Journey Analytics Developer (AD0-E604)
 - Adobe Certified — Adobe Real-Time CDP Collaboration
 - PMI Authorized — Adobe Customer Journey Analytics (CJA)
 - PMI & LI Authorized — Adobe Analytics Skills for Decision-Making
