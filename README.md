@@ -4,7 +4,7 @@
 
 # Prathist Gowda Ashwath Narayana
 
-### AJO / CJA / AEP Developer · Adobe Certified Expert — AJO & CJA
+### AJO/CJA/AEP Developer · Adobe Certified Expert — AJO & CJA · Scottsdale, AZ
 
 **Journeys don’t fail at one node. They fail in composition.**
 
@@ -74,10 +74,29 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 
 | Area | Depth |
 |---|---|
-| **Adobe Journey Optimizer** | Event/audience journeys, waits/branches, re-entrance, conditions, custom actions, Offer Decisioning, fragments/Handlebars, consent/suppression, fatigue/capping, publish evidence |
-| **Adobe Experience Platform / Real-Time CDP** | XDM schemas, identity namespaces/graph, merge policy, Real-Time Customer Profile, streaming/batch ingestion, Web SDK/datastreams, audiences, destinations, DULE/consent governance |
+| **Adobe Journey Optimizer** | Event/audience journeys, waits/branches, re-entrance, conditions, custom actions, Offer Decisioning, fragments/Handlebars, consent/suppression, fatigue/capping, Test Mode/Dry Run, publish evidence |
+| **Adobe Experience Platform / Real-Time CDP** | XDM schemas, identity namespaces/graph, merge policy, Real-Time Customer Profile, streaming/batch ingestion, Web SDK/datastreams, Edge Network, streaming segmentation, audiences/activation, destinations, Data Distiller, Query Service SQL, Customer AI, DULE/consent governance |
 | **Customer Journey Analytics** | Connections, data views, segments, calculated metrics, derived fields, fallout/waterfall, attribution, suppression proof, journey reconciliation |
 | **Production readiness** | Idempotency, timeout-after-accept, retry classification, fallback, endpoint capacity, ugly-data testing, observability identifiers, publish/hold decisions |
+| **Adobe Analytics / Launch / Campaign Classic** | Analysis Workspace, event tracking, A/B and multivariate testing, data layer, rules/extensions, ACC v7 workflows, delivery templates, typology rules |
+| **Integration & governance** | SFMC-to-AJO/AEP migration, encrypted REST custom actions, Azure Blob activation, HTML/CSS, DULE, consent/preferences, GDPR/HIPAA/CCPA, SQL, JSON, Postman, JIRA, Git, Power BI, Tableau, Agile, UAT, production support |
+
+## Experience — resume-aligned
+
+| Role | Context | What it proves here |
+|---|---|---|
+| AJO/CJA Developer · Aug 2024–Nov 2026 | Financial-services journey work | Event/audience-qualification journeys at 50K–1M+ scale, overlapping-entry deduplication, fatigue/suppression, ECID/EID stitching, SFMC-to-AJO/AEP migration support, migration + email-validation tooling, AJO Test Mode/Dry Run and Query Service SQL validation, CJA waterfall reconciliation |
+| AEP/AJO Developer · Jul 2023–May 2024 | Sagility, healthcare | 300K+ patient profiles unified, Web SDK/datastream streaming, Azure Blob AEP-to-SFMC export, Customer AI + Offer Decisioning, DULE/consent/HIPAA controls, CJA funnel diagnosis |
+| CJA Intern · Apr–Jul 2023 | New England College | Athletics CJA reporting, KPIs, identity rules, segments, qualified/inclusion/exclusion waterfall and fallout, A/B and multivariate measurement |
+| Adobe Campaign Developer · Jan 2021–Jul 2022 | Rippling | Campaign Classic v7 banking/finance workflows, typology rules, ACC-to-AJO/AEP/CJA migration patterns, Web SDK audiences, CJA journey measurement |
+| Adobe Analytics Developer · Jan 2020–Jan 2021 | Altumind | Launch data layer/rules/extensions, Analytics tagging under GDPR/consent, Analysis Workspace funnels, Campaign Classic email execution |
+
+Client/employer detail beyond this table stays on the resume/portfolio; the systems here are synthetic rebuilds of project patterns, with no client data.
+
+## Education
+
+- MS, Computer Information Systems — New England College, Henniker, NH
+- BE, Electronics & Communication Engineering — Visvesvaraya Technological University, Belgaum, India
 
 ## Writing
 
@@ -87,9 +106,11 @@ A break upstream becomes a wrong send, multiplied frequency cap, suppression mis
 
 ## Certifications
 
-- Adobe Certified Expert — Adobe Journey Optimizer Developer (AD0-E606)
-- Adobe Certified Expert — Customer Journey Analytics Developer (AD0-E604)
-- Adobe Real-Time CDP Collaboration
+- Adobe Certified Expert — Adobe Journey Optimizer Developer Expert (AD0-E606)
+- Adobe Certified Expert — Adobe Customer Journey Analytics Developer Expert (AD0-E604)
+- Adobe Certified — Adobe Real-Time CDP Collaboration
+- PMI Authorized — Adobe Customer Journey Analytics (CJA)
+- PMI & LI Authorized — Adobe Analytics Skills for Decision-Making
 
 ## Currently exploring
 
